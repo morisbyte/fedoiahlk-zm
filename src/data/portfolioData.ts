@@ -115,6 +115,20 @@ export const ARTWORKS_DATA: Artwork[] = [
 
 export const TECH_PROJECTS_DATA: TechProject[] = [
   {
+    id: 'tech-6',
+    title: 'Aurelia Company Website',
+    category: 'Web Development',
+    description: 'A professional business website showcasing corporate identity, services, and brand presence.',
+    technologies: ['React', 'Tailwind CSS', 'Vite', 'TypeScript'],
+    highlights: [
+      'Responsive design ensuring optimal viewing across desktop and mobile devices',
+      'Clean, professional interface highlighting brand identity',
+      'Deployed on Vercel for fast, global performance'
+    ],
+    link: 'https://aurelia-company.vercel.app/',
+    github: '#'
+  },
+  {
     id: 'tech-1',
     title: 'AuraScript Digital Calligraphy Hub',
     category: 'Web Development',
@@ -182,6 +196,20 @@ export const TECH_PROJECTS_DATA: TechProject[] = [
     ],
     isEducational: true,
     link: '#',
+    github: '#'
+  },
+  {
+    id: 'tech-6',
+    title: 'Aurelia Company Website',
+    category: 'Web Development',
+    description: 'A professional business website showcasing corporate identity, services, and brand presence.',
+    technologies: ['React', 'Tailwind CSS', 'Vite', 'TypeScript'],
+    highlights: [
+      'Responsive design ensuring optimal viewing across desktop and mobile devices',
+      'Clean, professional interface highlighting brand identity',
+      'Deployed on Vercel for fast, global performance'
+    ],
+    link: 'https://aurelia-company.vercel.app/',
     github: '#'
   }
 ];

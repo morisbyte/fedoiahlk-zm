@@ -26,7 +26,6 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection, onNavigate }) => 
     { id: 'orders', label: 'Order Now' },
     { id: 'testimonials', label: 'Testimonials' },
     { id: 'projects', label: 'Projects' },
-    { id: 'aurelia', label: 'Aurelia' },
     { id: 'journey', label: 'Journey' },
     { id: 'achievements', label: 'Achievements' },
     { id: 'learning', label: 'Learning' },
@@ -77,7 +76,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection, onNavigate }) => 
               <button
                 key={item.id}
                 onClick={() => handleClick(item.id)}
-                className={`px-3.5 py-1.5 text-xs uppercase tracking-widest font-semibold rounded-full transition-all duration-200 cursor-pointer ${
+                className={`px-2 py-1 text-[10px] uppercase tracking-widest font-semibold rounded-full transition-all duration-200 cursor-pointer ${
                   isActive 
                     ? 'bg-[#990000] text-[#F7F4EF] shadow-sm' 
                     : 'text-[#111111]/70 hover:text-[#111111] hover:bg-[#111111]/5'

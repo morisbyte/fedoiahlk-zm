@@ -5,9 +5,10 @@ import { TechProject } from '../types';
 interface ProjectModalProps {
   project: TechProject | null;
   onClose: () => void;
+  onRedirect: (link: string, title: string) => void;
 }
 
-export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) => {
+export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose, onRedirect }) => {
   if (!project) return null;
 
   return (
@@ -88,14 +89,12 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
             </a>
           )}
           {project.link && (
-            <a 
-              href={project.link}
-              target="_blank"
-              rel="noopener noreferrer"
+            <button 
+              onClick={() => onRedirect(project.link, project.title)}
               className="flex items-center gap-2 px-4 py-2 text-xs font-bold uppercase tracking-widest rounded-xl bg-[#990000] text-[#F7F4EF] hover:bg-[#111111] transition-colors shadow-lg"
             >
               <ExternalLink className="w-4 h-4" /> Live Preview
-            </a>
+            </button>
           )}
         </div>
       </div>

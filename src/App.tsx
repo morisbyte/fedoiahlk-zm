@@ -7,7 +7,6 @@ import { ArtGallery } from './components/ArtGallery';
 import { CustomOrders } from './components/CustomOrders';
 import { Testimonials } from './components/Testimonials';
 import { TechProjects } from './components/TechProjects';
-import { AureliaSanctuary } from './components/AureliaSanctuary';
 import { Journey } from './components/Journey';
 import { Achievements } from './components/Achievements';
 import { CurrentlyLearning } from './components/CurrentlyLearning';
@@ -18,7 +17,7 @@ export default function App() {
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ['hero', 'about', 'skills', 'art', 'orders', 'testimonials', 'projects', 'aurelia', 'journey', 'achievements', 'learning', 'contact'];
+      const sections = ['hero', 'about', 'skills', 'art', 'orders', 'testimonials', 'projects', 'journey', 'achievements', 'learning', 'contact'];
       const scrollPosition = window.scrollY + 200;
 
       for (const sectionId of sections) {
@@ -57,7 +56,6 @@ export default function App() {
         <CustomOrders />
         <Testimonials />
         <TechProjects />
-        <AureliaSanctuary />
         <Journey />
         <Achievements />
         <CurrentlyLearning />

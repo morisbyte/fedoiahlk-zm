@@ -26,6 +26,7 @@ export const Skills: React.FC = () => {
       description: 'Building modern web applications and exploring digital tools and secure foundations.',
       skills: [
         { name: 'Web Development', desc: 'HTML5, CSS3, JavaScript (ES6+), React, and Tailwind CSS', icon: <Globe className="w-4 h-4 text-[#990000]" /> },
+        { name: 'Programming', desc: 'Python, TypeScript, and foundational computer science logic', icon: <Code className="w-4 h-4 text-[#990000]" /> },
         { name: 'Ethical Hacking', desc: 'Foundational cybersecurity awareness, defensive coding & labs', icon: <Shield className="w-4 h-4 text-emerald-600" /> },
         { name: 'AI Tools', desc: 'Prompt engineering, LLM collaboration, and AI-assisted workflows', icon: <Cpu className="w-4 h-4 text-[#990000]" /> },
       ]
@@ -39,6 +40,7 @@ export const Skills: React.FC = () => {
         { name: 'E-Commerce', desc: 'Online store concepts, product presentation, and checkout flow UX', icon: <ShoppingBag className="w-4 h-4 text-[#990000]" /> },
         { name: 'Meta Ads', desc: 'Ad campaign planning, audience segmentation, and creative testing', icon: <Megaphone className="w-4 h-4 text-[#990000]" /> },
         { name: 'Digital Marketing', desc: 'Brand storytelling, social media strategy, and conversion funnels', icon: <Sparkles className="w-4 h-4 text-[#990000]" /> },
+        { name: 'Freelancing', desc: 'Client communication, project management, and remote collaboration', icon: <Briefcase className="w-4 h-4 text-[#990000]" /> },
       ]
     },
   ];

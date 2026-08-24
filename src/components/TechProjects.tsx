@@ -3,10 +3,12 @@ import { Sparkles, Code, ExternalLink, ShieldAlert, Layers } from 'lucide-react'
 import { TechProject } from '../types';
 import { TECH_PROJECTS_DATA } from '../data/portfolioData';
 import { ProjectModal } from './ProjectModal';
+import { RedirectModal } from './RedirectModal';
 
 export const TechProjects: React.FC = () => {
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [activeProject, setActiveProject] = useState<TechProject | null>(null);
+  const [redirectTarget, setRedirectTarget] = useState<{ link: string, title: string } | null>(null);
 
   const categories = ['All', 'Web Development', 'E-Commerce', 'Meta Ads', 'Creative Technology', 'Cybersecurity Learning'];
 
@@ -54,7 +56,7 @@ export const TechProjects: React.FC = () => {
           {filteredProjects.map((project) => (
             <div 
               key={project.id}
-              className="bg-[#EFECE6] border border-[#111111]/10 rounded-3xl p-7 shadow-xl hover:shadow-2xl hover:border-[#990000]/50 transition-all duration-300 flex flex-col justify-between group backdrop-blur-xl"
+              className="bg-[#EFECE6] border border-[#111111]/10 rounded-3xl p-7 shadow-xl hover:shadow-2xl hover:border-[#990000]/50 transition-all duration-300 flex flex-col justify-between group backdrop-blur-xl hover:-translate-y-2 hover:scale-[1.02]"
             >
               <div>
                 <div className="flex items-center justify-between mb-4">
@@ -98,15 +100,13 @@ export const TechProjects: React.FC = () => {
                   <Layers className="w-4 h-4" /> View Details
                 </button>
                 {project.link && (
-                  <a
-                    href={project.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                  <button
+                    onClick={() => setRedirectTarget({ link: project.link!, title: project.title })}
                     className="p-2 rounded-xl bg-[#F7F4EF] border border-[#111111]/10 text-[#111111]/70 hover:bg-[#990000] hover:text-[#F7F4EF] transition-colors"
                     aria-label="View live project"
                   >
                     <ExternalLink className="w-4 h-4" />
-                  </a>
+                  </button>
                 )}
               </div>
             </div>
@@ -116,7 +116,15 @@ export const TechProjects: React.FC = () => {
       </div>
 
       {/* Project Detail Modal */}
-      <ProjectModal project={activeProject} onClose={() => setActiveProject(null)} />
+      <ProjectModal 
+        project={activeProject} 
+        onClose={() => setActiveProject(null)} 
+        onRedirect={(link, title) => {
+          setActiveProject(null);
+          setRedirectTarget({ link, title });
+        }}
+      />
+      <RedirectModal project={redirectTarget} onClose={() => setRedirectTarget(null)} />
     </section>
   );
 };

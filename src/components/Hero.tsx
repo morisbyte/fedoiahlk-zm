@@ -48,7 +48,7 @@ export const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
             </div>
 
             <p className="text-base sm:text-lg text-[#111111]/80 font-light leading-relaxed max-w-2xl">
-              I'm a 15-year-old pre-medical student and creative learner passionate about art, Arabic calligraphy, web development, e-commerce, digital marketing, and technology.
+              I'm a 15-year-old pre-medical student and creative learner passionate about art, Arabic calligraphy, web development, e-commerce, digital marketing, programming, freelancing, and technology.
             </p>
 
             <div className="flex flex-wrap items-center gap-4 pt-2">
