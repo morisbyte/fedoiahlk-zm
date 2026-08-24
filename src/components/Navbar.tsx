@@ -52,7 +52,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection, onNavigate }) => 
         >
           <div className="w-10 h-10 rounded-full overflow-hidden border border-[#990000]/30 shadow-sm group-hover:scale-105 transition-transform flex-shrink-0 bg-[#EFECE6]">
             <img 
-              src="/src/assets/images/bisma_logo_1787572354631.jpg" 
+              src="/bisma_logo.jpg" 
               alt="Bisma Fatima Meer Logo" 
               className="w-full h-full object-cover"
               referrerPolicy="no-referrer"
