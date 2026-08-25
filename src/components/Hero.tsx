@@ -113,6 +113,7 @@ export const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
                     alt="Bisma Fatima Meer Emblem" 
                     className="w-full h-full object-cover rounded-full"
                     referrerPolicy="no-referrer"
+                    loading="eager"
                   />
                 </div>
                 <h3 className="font-serif italic font-bold text-2xl text-[#111111] mb-1">
