@@ -199,7 +199,7 @@ export const TECH_PROJECTS_DATA: TechProject[] = [
     github: '#'
   },
   {
-    id: 'tech-6',
+    id: 'tech-7',
     title: 'Aurelia Company Website',
     category: 'Web Development',
     description: 'A professional business website showcasing corporate identity, services, and brand presence.',

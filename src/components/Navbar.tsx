@@ -56,6 +56,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection, onNavigate }) => 
               alt="Bisma Fatima Meer Logo" 
               className="w-full h-full object-cover"
               referrerPolicy="no-referrer"
+              loading="eager"
             />
           </div>
           <div>

@@ -109,7 +109,7 @@ export const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
               <div className="relative z-10 flex flex-col items-center justify-center py-4 text-center">
                 <div className="w-36 h-36 rounded-full overflow-hidden border-2 border-[#990000]/30 shadow-2xl mb-4 bg-[#F7F4EF] p-1 flex items-center justify-center">
                   <img 
-                    src="/src/assets/images/bisma_logo_1787572354631.jpg" 
+                    src="/bisma_logo.jpg" 
                     alt="Bisma Fatima Meer Emblem" 
                     className="w-full h-full object-cover rounded-full"
                     referrerPolicy="no-referrer"

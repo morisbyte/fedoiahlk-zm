@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Sparkles, Mail, Instagram, Linkedin, Github, Send, CheckCircle2, MessageSquare, MapPin, Globe, Phone } from 'lucide-react';
+import { Sparkles, Mail, Instagram, Linkedin, Github, Send, CheckCircle2, MessageSquare, MapPin, Globe, Phone, Twitter } from 'lucide-react';
 
 export const Contact: React.FC = () => {
   const [formData, setFormData] = useState({
@@ -116,6 +116,24 @@ export const Contact: React.FC = () => {
                     aria-label="Instagram"
                   >
                     <Instagram className="w-5 h-5" />
+                  </a>
+                  <a 
+                    href="https://twitter.com" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="p-3 rounded-xl bg-[#F7F4EF] border border-[#111111]/10 text-[#111111]/70 hover:bg-[#990000] hover:text-[#F7F4EF] hover:border-[#990000] transition-all"
+                    aria-label="Twitter"
+                  >
+                    <Twitter className="w-5 h-5" />
+                  </a>
+                  <a 
+                    href="https://tiktok.com" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="p-3 rounded-xl bg-[#F7F4EF] border border-[#111111]/10 text-[#111111]/70 hover:bg-[#990000] hover:text-[#F7F4EF] hover:border-[#990000] transition-all"
+                    aria-label="TikTok"
+                  >
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.78 0 2.89 2.89 0 0 1 2.89-2.89H13v3.45a2.89 2.89 0 0 1-5.78 0 2.89 2.89 0 0 1 2.89-2.89H13v3.45a6.34 6.34 0 0 0-6.34-6.34z"></path></svg>
                   </a>
                   <a 
                     href="https://linkedin.com" 
